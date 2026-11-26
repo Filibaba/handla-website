@@ -33,7 +33,7 @@
     <meta name="theme-color" content="#dee3f0" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#1A1B20" media="(prefers-color-scheme: dark)">
     <link rel="preconnect" href="https://unpkg.com" crossorigin>
-    <link rel="stylesheet" href="../styles.css?v=duo5">
+    <link rel="stylesheet" href="../styles.css?v=loader1">
     <link rel="shortcut icon" href="../gfx/handla-favicon.png">
     <link rel="apple-touch-icon" href="../gfx/handla-favicon.png">
     <script type="application/ld+json">
@@ -118,7 +118,7 @@
     <img src="../gfx/handla.svg" class="handla-logo" alt="Handla" width="443" height="185">
 
     <div class="hero-iphone">
-      <div class="spline-loader" id="splineLoader"><div class="spline-loader-spinner"></div></div>
+      <div class="spline-loader"><div class="spline-loader-phone"></div></div>
       <canvas id="spline-canvas" class="hero-spline" data-scene="../gfx/hero/handla-hero-fi.splinecode?v=2"></canvas>
     </div>
 
@@ -241,8 +241,8 @@
     <h2>Tehty iPhone Duolle</h2>
     <p class="duo-lead"><span>Avaa se suurta näyttöä varten.</span> <span>Taita se, kun resepti on auki, niin kokkaustila ottaa ohjat.</span></p>
     <picture>
-      <source type="image/webp" media="(prefers-color-scheme: dark)" srcset="../gfx/duo-folded-fi-dark.webp 1x, ../gfx/duo-folded-fi-dark@2x.webp 2x">
-      <source type="image/webp" srcset="../gfx/duo-folded-fi.webp 1x, ../gfx/duo-folded-fi@2x.webp 2x">
+      <source type="image/webp" media="(prefers-color-scheme: dark)" srcset="../gfx/duo-folded-fi-dark.webp?v=2 1x, ../gfx/duo-folded-fi-dark@2x.webp?v=2 2x">
+      <source type="image/webp" srcset="../gfx/duo-folded-fi.webp?v=2 1x, ../gfx/duo-folded-fi@2x.webp?v=2 2x">
       <source media="(prefers-color-scheme: dark)" srcset="../gfx/duo-folded-fi-dark.jpg 1x, ../gfx/duo-folded-fi-dark@2x.jpg 2x">
       <img class="duo-folded" src="../gfx/duo-folded-fi.jpg" srcset="../gfx/duo-folded-fi@2x.jpg 2x" fetchpriority="low" loading="lazy" decoding="async" width="960" height="668" alt="Handlan kokkaustila taitetussa iPhone Duossa">
     </picture>
@@ -379,6 +379,6 @@
 
   <script src="../js/main.js?v=duo1"></script>
   <script src="../js/lang-menu.js"></script>
-  <script type="module" src="../js/spline-init.js"></script>
+  <script type="module" src="../js/spline-init.js?v=loader2"></script>
   </body>
 </html>
