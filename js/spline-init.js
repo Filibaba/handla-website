@@ -1,4 +1,4 @@
-import { Application } from 'https://unpkg.com/@splinetool/runtime@1.12.98/build/runtime.js';
+const RUNTIME = 'https://unpkg.com/@splinetool/runtime@1.12.98/build/runtime.js';
 
 // The hero's iPhone Air is a Spline scene with the app preview video on its screen
 // (gfx/hero/handla-hero-<lang>.splinecode). main.js tilts it with the cursor and the scroll.
@@ -32,16 +32,21 @@ const frames = n => new Promise(resolve => {
 });
 
 const box = canvas.parentElement;
-const app = new Application(canvas);
-const caught = catchVideos();
-app.load(canvas.dataset.scene).finally(caught.release).then(async () => {
+
+async function start() {
+  const { Application } = await import(RUNTIME);
+  const app = new Application(canvas);
+  const caught = catchVideos();
+  try { await app.load(canvas.dataset.scene); } finally { caught.release(); }
+
   const phone = app.findObjectByName('IPhone Air');
   if (phone) {
     window.__splinePhone     = phone;
     window.__splinePhoneBase = { rx: phone.rotation.x, ry: phone.rotation.y, rz: phone.rotation.z };
   }
 
-  const video = caught.videos.find(v => v.src.startsWith('data:video') || v.duration > 1);
+  const { videos } = caught;
+  const video = videos.find(v => v.src.startsWith('data:video') || v.duration > 1) ?? videos.at(-1);
   if (video) {
     video.currentTime = 0;
     video.play().catch(() => {});
@@ -49,4 +54,7 @@ app.load(canvas.dataset.scene).finally(caught.release).then(async () => {
   }
   await frames(4);                          // a few frames for Spline to draw it onto the screen (as on plantry.app)
   box.classList.add('is-ready');            // swaps the placeholder for the 3D phone (styles.css)
-}, () => box.classList.add('is-failed'));   // no scene: the placeholder stays, without the shimmer
+}
+
+// No runtime, no WebGL or no scene: the placeholder stays, without the shimmer
+start().catch(() => box.classList.add('is-failed'));
