@@ -26,8 +26,12 @@ function framePresented(video) {
   });
 }
 
-const nextFrames = () => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+const frames = n => new Promise(resolve => {
+  const tick = () => (--n > 0 ? requestAnimationFrame(tick) : resolve());
+  requestAnimationFrame(tick);
+});
 
+const box = canvas.parentElement;
 const app = new Application(canvas);
 const caught = catchVideos();
 app.load(canvas.dataset.scene).finally(caught.release).then(async () => {
@@ -43,7 +47,6 @@ app.load(canvas.dataset.scene).finally(caught.release).then(async () => {
     video.play().catch(() => {});
     await Promise.race([framePresented(video), new Promise(r => setTimeout(r, 3000))]);
   }
-  await nextFrames();                                // let Spline draw it onto the screen
-  await nextFrames();
-  canvas.parentElement.classList.add('is-ready');    // swaps the placeholder for the 3D phone (styles.css)
-});
+  await frames(4);                          // a few frames for Spline to draw it onto the screen (as on plantry.app)
+  box.classList.add('is-ready');            // swaps the placeholder for the 3D phone (styles.css)
+}, () => box.classList.add('is-failed'));   // no scene: the placeholder stays, without the shimmer
