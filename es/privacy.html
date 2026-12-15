@@ -63,7 +63,7 @@
     <div class="about-inner">
       <h2>En pocas palabras</h2>
       <p>Tus listas, recetas y ajustes se guardan en tu dispositivo. No hay cuenta de Handla, así que no hay nada en lo que tengamos que iniciarte sesión.</p>
-      <p>Handla envía estadísticas de uso anónimas a través de TelemetryDeck, no muestra anuncios y no usa identificadores publicitarios. Aparte de esas estadísticas, algo sale de tu dispositivo solo cuando tú lo pides: al guardar una receta desde un enlace, al compartir una lista, una receta o un plan de comidas, o al suscribirte a Premium. Cada caso se explica a continuación.</p>
+      <p>Handla envía estadísticas de uso anónimas a través de TelemetryDeck, no muestra anuncios y no usa identificadores publicitarios. Aparte de esas estadísticas, algo sale de tu dispositivo solo cuando tú lo pides: al guardar una receta, al escanear una página de un libro de cocina que Handla no puede leer por sí sola, al traducir una receta o crear una foto de receta con Premium, al compartir una lista, una receta o un plan de comidas, o al suscribirte a Premium. Cada caso se explica a continuación.</p>
 
       <h2>Qué guarda Handla y dónde</h2>
       <p>Todo lo que creas en Handla vive en tu dispositivo: tus listas y sus productos, las recetas que guardas o escribes, tus planes de comidas y tus ajustes. No se nos envía nada de esto, y no podemos verlo.</p>
@@ -81,15 +81,30 @@
 
       <h2>Guardar recetas desde enlaces</h2>
       <p>Cuando guardas una receta de una web, Handla descarga esa página por sí misma y extrae la receta en tu dispositivo. La web ve una petición, igual que la de cualquier navegador.</p>
-      <p>Guardar un reel de Instagram o un TikTok pasa por nuestro propio servidor, media.plantry.app, que obtiene la publicación y devuelve su vídeo y su texto. A ese servidor le enviamos el enlace que compartiste y nada sobre ti. La receta terminada se guarda en tu dispositivo.</p>
+      <p>Guardar un reel de Instagram o un TikTok pasa por nuestro propio servidor, media.plantry.app, que obtiene la publicación y devuelve su vídeo y su texto. A ese servidor le enviamos el enlace que compartiste y nada sobre ti. La receta terminada se guarda en tu dispositivo. Cuando un reel o un TikTok no trae la receta por escrito, Handla saca los pasos de lo que se dice y se ve en el vídeo, y lo hace en tu dispositivo.</p>
+      <p>Importar recetas desde un archivo de exportación de Mela o Paprika ocurre por completo en tu dispositivo. No se sube nada.</p>
+
+      <h2>Escanear páginas de libros de cocina</h2>
+      <p>Cuando fotografías una página de un libro de cocina, impresa o escrita a mano, Handla la lee primero en tu dispositivo. Solo cuando esa lectura parece llena de errores, como pasa a menudo con la letra a mano, Handla reduce la foto y la envía a nuestro propio servidor en scan.plantry.app. Ese servidor la reenvía a Claude, un modelo de IA de Anthropic, que lee la página y devuelve la receta. La receta se guarda en tu dispositivo.</p>
+      <p><b>No guardamos la foto.</b> No se almacena en nuestro servidor y no se usa para entrenar ningún modelo.</p>
+      <p>La petición incluye también tu recibo de compra del App Store y, si no tienes Premium, el registro firmado por Apple que confirma que descargaste Handla (una AppTransaction). El servidor los usa para comprobar si tienes una suscripción y para contar las páginas gratis que has usado. Ninguno de los dos incluye tu nombre ni tu correo electrónico.</p>
+
+      <h2>Detalles de las recetas</h2>
+      <p>Cuando guardas una receta, Handla puede enviar su foto, sus ingredientes y sus pasos a scan.plantry.app, donde Claude averigua qué tipo de plato es, qué lleva (por ejemplo, si es vegano o sin gluten), cuánto se tarda en prepararlo y si se sirve caliente, lo que le pone a la foto una voluta de vapor. Las respuestas se guardan con la receta en tu dispositivo, y la foto no se queda en nuestro servidor. La petición incluye el mismo recibo o la misma AppTransaction que un escaneo, y es gratis para todo el mundo.</p>
+
+      <h2>Traducir recetas</h2>
+      <p>Cuando una receta que guardas de la web, Instagram o TikTok está escrita en otro idioma, Handla la traduce al tuyo. Con Premium, las palabras de la receta (el nombre, la introducción, los ingredientes y los pasos) van a nuestro propio servidor en media.plantry.app, que las hace traducir por un modelo de IA de OpenAI y devuelve la traducción. Las cantidades y las unidades se quedan en tu dispositivo, y la petición incluye tu recibo del App Store para que el servidor pueda comprobar tu suscripción. Sin Premium, Handla traduce en tu dispositivo con Apple Intelligence, cuando tu dispositivo y tu idioma lo admiten, y no se envía nada.</p>
+
+      <h2>Fotos de recetas con Premium</h2>
+      <p>Con Premium, Handla puede mejorar la foto de una receta o crear una para una receta que no la tiene. Para mejorarla, la foto se envía, junto con el nombre y los ingredientes de la receta, a nuestro propio servidor en media.plantry.app; para crear una nueva solo se envían el nombre y los ingredientes. El servidor encarga la imagen a un modelo de imagen de OpenAI y la devuelve, y Handla la guarda con la receta en tu dispositivo. La petición incluye también tu recibo del App Store, para que el servidor pueda comprobar tu suscripción.</p>
 
       <h2>Compartir listas, recetas y planes de comidas</h2>
       <p>Cuando compartes una lista, Handla pasa su texto a la app que elijas, como Mensajes o Mail; nada pasa por nosotros. Cuando compartes una receta o un plan de comidas como enlace, Handla sube esa receta o ese plan, con sus fotos, a nuestro servidor recipe.handlagrocerylist.app para que el enlace tenga algo que mostrar. Cualquiera que tenga el enlace puede abrirlo. No se envía nada más de tu dispositivo, y lo que se sube no lleva tu nombre ni tu cuenta de Apple. Escríbenos si quieres que retiremos un enlace compartido.</p>
 
       <h2>Cámara, micrófono y voz</h2>
-      <p>Handla solo los pide la primera vez que usas «Añadir con la voz» o cuando activas la cocina manos libres, y puedes negarte y seguir usando todo lo demás.</p>
+      <p>Handla solo los pide la primera vez que usas «Añadir con la voz», cuando activas la cocina manos libres o cuando escaneas con la cámara una página de un libro de cocina, y puedes negarte y seguir usando todo lo demás.</p>
       <p><b>Añadir con la voz.</b> Convierte lo que dices en productos de tu lista, con el micrófono y el reconocimiento de voz. Actívalo en Ajustes y, al tocar +, empieza a escuchar enseguida; también hay un micrófono junto al campo para añadir. El reconocimiento se hace en tu dispositivo, con el modelo de voz propio de iOS. Mientras ese modelo no se haya descargado para tu idioma, lo sustituye el reconocimiento de voz anterior de iOS, y Apple puede entonces procesar el audio en sus servidores, según la <a href="https://www.apple.com/es/legal/privacy/">política de privacidad de Apple</a>. Handla nunca guarda ni sube el audio.</p>
-      <p><b>Cámara.</b> Detecta una mano levantada para que puedas pasar la página mientras cocinas. La detección de gestos se hace por completo en tu dispositivo, y las imágenes nunca se guardan ni se suben.</p>
+      <p><b>Cámara.</b> Detecta una mano levantada para que puedas pasar la página mientras cocinas. La detección de gestos se hace por completo en tu dispositivo, y las imágenes nunca se guardan ni se suben. También fotografía páginas de libros de cocina cuando escaneas una; lo que pasa con esas fotos se explica arriba, en Escanear páginas de libros de cocina.</p>
       <p><b>Órdenes de voz al cocinar.</b> Escucha órdenes cortas como «siguiente paso» mientras cocinas con las manos libres. El reconocimiento se hace en tu dispositivo. El audio no se guarda ni se sube.</p>
 
       <h2>Suscripciones y pagos</h2>
@@ -99,7 +114,7 @@
       <p>Si nos escribes, guardamos tu mensaje y tu dirección para poder responderte y hacer seguimiento si el mismo problema vuelve a aparecer. No te añadimos a ninguna lista de correo y no compartimos tu dirección con nadie.</p>
 
       <h2>Quién más participa</h2>
-      <p>La lista completa: Apple, por el App Store, los pagos, el reconocimiento de voz y el dictado; TelemetryDeck, para las estadísticas anónimas descritas arriba; RevenueCat, para comprobar las suscripciones; y las webs y redes sociales de las que elijas guardar una receta. No hay redes publicitarias, ni intermediarios de datos, ni píxeles de seguimiento. No vendemos, alquilamos ni intercambiamos información personal, y nunca lo hemos hecho.</p>
+      <p>La lista completa: Apple, por el App Store, los pagos, el reconocimiento de voz y el dictado; TelemetryDeck, para las estadísticas anónimas descritas arriba; RevenueCat, para comprobar las suscripciones; Anthropic, cuyo modelo Claude lee páginas de libros de cocina y averigua los detalles de las recetas para nuestro servidor de escaneo; OpenAI, cuyos modelos traducen recetas y crean fotos de recetas para nuestro servidor multimedia; y las webs y redes sociales de las que elijas guardar una receta. No hay redes publicitarias, ni intermediarios de datos, ni píxeles de seguimiento. No vendemos, alquilamos ni intercambiamos información personal, y nunca lo hemos hecho.</p>
 
       <h2>Menores</h2>
       <p>Handla no está dirigida a menores de 13 años, y no recopilamos a sabiendas información sobre ellos.</p>

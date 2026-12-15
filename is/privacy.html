@@ -63,7 +63,7 @@
     <div class="about-inner">
       <h2>Í stuttu máli</h2>
       <p>Listarnir þínir, uppskriftirnar og stillingarnar eru geymd í tækinu þínu. Það er enginn Handla-aðgangur, svo það er ekkert sem við þurfum að skrá þig inn í.</p>
-      <p>Handla sendir nafnlausar notkunartölur í gegnum TelemetryDeck, sýnir engar auglýsingar og notar engin auglýsingaauðkenni. Fyrir utan þessar tölur fer eitthvað aðeins úr tækinu þínu þegar þú biður um það: þegar þú vistar uppskrift af tengli, deilir lista, uppskrift eða matseðli, eða kaupir áskrift að Premium. Hverju og einu er lýst hér að neðan.</p>
+      <p>Handla sendir nafnlausar notkunartölur í gegnum TelemetryDeck, sýnir engar auglýsingar og notar engin auglýsingaauðkenni. Fyrir utan þessar tölur fer eitthvað aðeins úr tækinu þínu þegar þú biður um það: þegar þú vistar uppskrift, skannar síðu úr matreiðslubók sem Handla getur ekki lesið sjálft, þýðir uppskrift eða býrð til uppskriftamynd með Premium, deilir lista, uppskrift eða matseðli, eða kaupir áskrift að Premium. Hverju og einu er lýst hér að neðan.</p>
 
       <h2>Hvað Handla geymir og hvar</h2>
       <p>Allt sem þú býrð til í Handla er geymt í tækinu þínu: listarnir og vörurnar á þeim, uppskriftirnar sem þú vistar eða skrifar, máltíðaráætlanirnar og stillingarnar. Ekkert af því er sent til okkar og við getum ekki séð það.</p>
@@ -81,15 +81,30 @@
 
       <h2>Uppskriftir vistaðar af tenglum</h2>
       <p>Þegar þú vistar uppskrift af vefsíðu sækir Handla síðuna sjálft og les uppskriftina úr henni í tækinu þínu. Vefsíðan sér beiðni, eins og frá hvaða vafra sem er.</p>
-      <p>Þegar þú vistar Instagram-reel eða TikTok fer það í gegnum okkar eigin netþjón á media.plantry.app, sem sækir færsluna og skilar myndbandinu og myndatextanum. Við sendum þjóninum tengilinn sem þú deildir og ekkert um þig. Tilbúna uppskriftin er geymd í tækinu þínu.</p>
+      <p>Þegar þú vistar Instagram-reel eða TikTok fer það í gegnum okkar eigin netþjón á media.plantry.app, sem sækir færsluna og skilar myndbandinu og myndatextanum. Við sendum þjóninum tengilinn sem þú deildir og ekkert um þig. Tilbúna uppskriftin er geymd í tækinu þínu. Þegar reel eða TikTok er ekki með skrifaða uppskrift tínir Handla skrefin saman úr því sem er sagt og sýnt í myndbandinu, og það gerist í tækinu þínu.</p>
+      <p>Þegar þú flytur inn uppskriftir úr útflutningsskrá frá Mela eða Paprika er skráin lesin alfarið í tækinu þínu. Ekkert er sent upp.</p>
+
+      <h2>Skönnun síðna úr matreiðslubókum</h2>
+      <p>Þegar þú tekur mynd af síðu úr matreiðslubók, prentaðri eða handskrifaðri, les Handla hana fyrst í tækinu þínu. Aðeins þegar sá lestur virðist rangur, eins og oft gerist með handskrift, minnkar Handla myndina og sendir hana á okkar eigin netþjón á scan.plantry.app. Sá netþjónn sendir hana áfram til Claude, gervigreindarlíkans frá Anthropic, sem les síðuna og skilar uppskriftinni. Uppskriftin er geymd í tækinu þínu.</p>
+      <p><b>Við geymum ekki myndina.</b> Hún er ekki vistuð á netþjóninum okkar og hún er ekki notuð til að þjálfa neitt líkan.</p>
+      <p>Beiðninni fylgir líka App Store-kvittunin þín og, ef þú ert ekki með Premium, undirrituð staðfesting frá Apple á því að þú hafir sótt Handla (svokölluð AppTransaction). Netþjónninn notar þær til að kanna hvort þú sért með áskrift og til að telja hve margar ókeypis síður þú hefur notað. Hvorug þeirra inniheldur nafnið þitt eða netfang.</p>
+
+      <h2>Upplýsingar um uppskriftir</h2>
+      <p>Þegar þú vistar uppskrift getur Handla sent mynd hennar, hráefni og skref á scan.plantry.app, þar sem Claude finnur út hvers konar réttur þetta er, hvað er í honum (til dæmis hvort hann sé vegan eða glútenlaus), hve langan tíma hann tekur og hvort hann sé borinn fram heitur, sem gefur myndinni gufustrók. Svörin eru geymd með uppskriftinni í tækinu þínu og myndin er ekki geymd á netþjóninum okkar. Beiðninni fylgir sama kvittun eða AppTransaction og við skönnun, og þetta er ókeypis fyrir alla.</p>
+
+      <h2>Þýðing uppskrifta</h2>
+      <p>Þegar uppskrift sem þú vistar af vefnum, Instagram eða TikTok er skrifuð á öðru tungumáli þýðir Handla hana á þitt. Með Premium eru orð uppskriftarinnar (heitið, inngangurinn, hráefnin og skrefin) send á okkar eigin netþjón á media.plantry.app, sem lætur gervigreindarlíkan frá OpenAI þýða þau og sendir þýðinguna til baka. Magn og einingar verða eftir í tækinu þínu og beiðninni fylgir App Store-kvittunin þín svo netþjónninn geti kannað áskriftina. Án Premium þýðir Handla í tækinu þínu með Apple Intelligence þar sem tækið og tungumálið styðja það, og ekkert er sent.</p>
+
+      <h2>Uppskriftamyndir með Premium</h2>
+      <p>Með Premium getur Handla lagað mynd af uppskrift, eða búið til mynd fyrir uppskrift sem hefur enga. Þegar mynd er löguð er hún send, ásamt heiti og hráefnum uppskriftarinnar, á okkar eigin netþjón á media.plantry.app; fyrir nýja mynd eru aðeins heitið og hráefnin send. Netþjónninn lætur myndlíkan frá OpenAI búa til myndina og sendir hana til baka, og Handla geymir hana með uppskriftinni í tækinu þínu. Beiðninni fylgir líka App Store-kvittunin þín svo netþjónninn geti kannað áskriftina.</p>
 
       <h2>Að deila listum, uppskriftum og matseðlum</h2>
       <p>Þegar þú deilir lista afhendir Handla textann appinu sem þú velur, til dæmis Messages eða Mail; ekkert fer í gegnum okkur. Þegar þú deilir uppskrift eða matseðli sem tengli hleður Handla uppskriftinni eða matseðlinum, ásamt myndum, upp á netþjóninn okkar á recipe.handlagrocerylist.app svo tengillinn hafi eitthvað að sýna. Hver sem er með tengilinn getur opnað hann. Ekkert annað er sent úr tækinu þínu og upphleðslan ber hvorki nafnið þitt né Apple Account. Skrifaðu okkur ef þú vilt láta fjarlægja deildan tengil.</p>
 
       <h2>Myndavél, hljóðnemi og tal</h2>
-      <p>Handla biður aðeins um þetta þegar þú notar „Bæta við með röddinni“ í fyrsta sinn eða kveikir á handfrjálsri eldamennsku, og þú getur neitað og samt notað allt annað.</p>
+      <p>Handla biður aðeins um þetta þegar þú notar „Bæta við með röddinni“ í fyrsta sinn, kveikir á handfrjálsri eldamennsku eða skannar síðu úr matreiðslubók með myndavélinni, og þú getur neitað og samt notað allt annað.</p>
       <p><b>Bæta við með röddinni.</b> Breytir því sem þú segir í vörur á listanum, með hljóðnemanum og talgreiningu. Kveiktu á því í Stillingum og þá byrjar snerting á + strax að hlusta; einnig er hljóðnemi við hliðina á reitnum. Greiningin fer fram í tækinu þínu, með eigin tallíkani iOS. Þar til það líkan hefur verið sótt fyrir tungumálið þitt hleypur eldri talgreining iOS í skarðið, og Apple gæti þá unnið úr hljóðinu á netþjónum sínum, samkvæmt <a href="https://www.apple.com/legal/privacy/">persónuverndarstefnu Apple</a>. Handla geymir hljóðið aldrei og sendir það aldrei.</p>
-      <p><b>Myndavél.</b> Fylgist með uppréttri hendi svo þú getir flett meðan þú eldar. Handahreyfingar eru greindar alfarið í tækinu þínu og myndirnar eru hvorki geymdar né sendar.</p>
+      <p><b>Myndavél.</b> Fylgist með uppréttri hendi svo þú getir flett meðan þú eldar. Handahreyfingar eru greindar alfarið í tækinu þínu og myndirnar eru hvorki geymdar né sendar. Hún tekur líka myndir af síðum úr matreiðslubókum þegar þú skannar; hvað verður um þær myndir kemur fram hér að ofan, undir Skönnun síðna úr matreiðslubókum.</p>
       <p><b>Raddskipanir við eldamennsku.</b> Hlustar eftir stuttum skipunum eins og „næsta skref“ þegar þú eldar handfrjálst. Greiningin fer fram í tækinu þínu. Hljóðið er hvorki geymt né sent.</p>
 
       <h2>Áskriftir og greiðslur</h2>
@@ -99,7 +114,7 @@
       <p>Ef þú skrifar okkur geymum við skilaboðin og netfangið svo við getum svarað og fylgt málinu eftir ef sama vandamál kemur upp aftur. Við setjum þig ekki á póstlista og látum netfangið ekki ganga áfram.</p>
 
       <h2>Hverjir aðrir koma við sögu</h2>
-      <p>Heildarlistinn: Apple, vegna App Store, greiðslna, talgreiningar og raddinnsláttar; TelemetryDeck, vegna nafnlausu tölfræðinnar hér að ofan; RevenueCat, til að kanna áskriftir; og vefsíðurnar og samfélagsmiðlarnir sem þú velur að vista uppskrift frá. Engin auglýsinganet, engir gagnamiðlarar og engir rakningarpixlar. Við seljum hvorki, leigjum né skiptum á persónuupplýsingum og höfum aldrei gert.</p>
+      <p>Heildarlistinn: Apple, vegna App Store, greiðslna, talgreiningar og raddinnsláttar; TelemetryDeck, vegna nafnlausu tölfræðinnar hér að ofan; RevenueCat, til að kanna áskriftir; Anthropic, en Claude-líkanið þaðan les síður úr matreiðslubókum og finnur upplýsingar um uppskriftir fyrir skönnunarþjóninn okkar; OpenAI, en líkön þaðan þýða uppskriftir og búa til uppskriftamyndir fyrir efnisþjóninn okkar; og vefsíðurnar og samfélagsmiðlarnir sem þú velur að vista uppskrift frá. Engin auglýsinganet, engir gagnamiðlarar og engir rakningarpixlar. Við seljum hvorki, leigjum né skiptum á persónuupplýsingum og höfum aldrei gert.</p>
 
       <h2>Börn</h2>
       <p>Handla er ekki ætlað börnum yngri en 13 ára og við söfnum ekki vísvitandi upplýsingum frá þeim.</p>

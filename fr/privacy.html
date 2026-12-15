@@ -63,7 +63,7 @@
     <div class="about-inner">
       <h2>En bref</h2>
       <p>Vos listes, vos recettes et vos réglages sont stockés sur votre appareil. Il n’y a pas de compte Handla, donc rien à quoi nous devrions vous connecter.</p>
-      <p>Handla envoie des statistiques d’utilisation anonymes via TelemetryDeck, n’affiche aucune publicité et n’utilise aucun identifiant publicitaire. En dehors de ces statistiques, une donnée ne quitte votre appareil que lorsque vous le demandez : quand vous enregistrez une recette depuis un lien, partagez une liste, une recette ou un plan de repas, ou vous abonnez à Premium. Chaque cas est décrit ci-dessous.</p>
+      <p>Handla envoie des statistiques d’utilisation anonymes via TelemetryDeck, n’affiche aucune publicité et n’utilise aucun identifiant publicitaire. En dehors de ces statistiques, une donnée ne quitte votre appareil que lorsque vous le demandez : quand vous enregistrez une recette, scannez une page de livre de cuisine que Handla ne sait pas lire seul, traduisez une recette ou créez une photo de recette avec Premium, partagez une liste, une recette ou un plan de repas, ou vous abonnez à Premium. Chaque cas est décrit ci-dessous.</p>
 
       <h2>Ce que Handla stocke, et où</h2>
       <p>Tout ce que vous créez dans Handla reste sur votre appareil : vos listes et leurs articles, les recettes que vous enregistrez ou rédigez, vos plans de repas et vos réglages. Rien de tout cela ne nous est envoyé, et nous ne pouvons pas le voir.</p>
@@ -81,15 +81,30 @@
 
       <h2>Enregistrer des recettes depuis des liens</h2>
       <p>Quand vous enregistrez une recette depuis un site web, Handla récupère lui-même la page et en extrait la recette sur votre appareil. Le site voit une requête, comme celle de n’importe quel navigateur.</p>
-      <p>L’enregistrement d’un Reel Instagram ou d’un TikTok passe par notre propre serveur, media.plantry.app, qui récupère la publication et renvoie sa vidéo et sa légende. Nous envoyons à ce serveur le lien que vous avez partagé, et rien qui vous concerne. La recette finale est stockée sur votre appareil.</p>
+      <p>L’enregistrement d’un Reel Instagram ou d’un TikTok passe par notre propre serveur, media.plantry.app, qui récupère la publication et renvoie sa vidéo et sa légende. Nous envoyons à ce serveur le lien que vous avez partagé, et rien qui vous concerne. La recette finale est stockée sur votre appareil. Quand un Reel ou un TikTok n’a pas de recette écrite, Handla retrouve les étapes dans ce qui est dit et montré dans la vidéo, et il le fait sur votre appareil.</p>
+      <p>L’importation de recettes depuis un fichier d’exportation de Mela ou de Paprika se fait entièrement sur votre appareil. Rien n’est envoyé.</p>
+
+      <h2>Scanner des pages de livres de cuisine</h2>
+      <p>Quand vous photographiez une page de livre de cuisine, imprimée ou manuscrite, Handla la lit d’abord sur votre appareil. Ce n’est que lorsque cette lecture semble erronée, comme c’est souvent le cas avec une écriture manuscrite, que Handla réduit la photo et l’envoie à notre propre serveur, scan.plantry.app. Ce serveur la transmet à Claude, un modèle d’IA d’Anthropic, qui lit la page et renvoie la recette. La recette est stockée sur votre appareil.</p>
+      <p><b>Nous ne conservons pas la photo.</b> Elle n’est pas stockée sur notre serveur et ne sert à entraîner aucun modèle.</p>
+      <p>La requête contient aussi votre reçu d’achat App Store et, si vous n’avez pas Premium, l’attestation signée par Apple indiquant que vous avez téléchargé Handla (appelée AppTransaction). Le serveur s’en sert pour vérifier si vous êtes abonné et pour compter les pages gratuites que vous avez utilisées. Ni l’un ni l’autre ne contient votre nom ou votre adresse e-mail.</p>
+
+      <h2>Détails des recettes</h2>
+      <p>Quand vous enregistrez une recette, Handla peut envoyer sa photo, ses ingrédients et ses étapes à scan.plantry.app, où Claude détermine de quel type de plat il s’agit, ce qu’il contient (par exemple s’il est végane ou sans gluten), combien de temps il faut pour le préparer et s’il se sert chaud, ce qui ajoute un filet de vapeur à sa photo. Les réponses sont stockées avec la recette sur votre appareil, et la photo n’est pas conservée sur notre serveur. La requête contient le même reçu ou la même AppTransaction qu’un scan, et c’est gratuit pour tout le monde.</p>
+
+      <h2>Traduire des recettes</h2>
+      <p>Quand une recette que vous enregistrez depuis le web, Instagram ou TikTok est écrite dans une autre langue, Handla la traduit dans la vôtre. Avec Premium, les mots de la recette (son nom, son introduction, ses ingrédients et ses étapes) sont envoyés à notre propre serveur, media.plantry.app, qui les fait traduire par un modèle d’IA d’OpenAI et renvoie la traduction. Les quantités et les unités restent sur votre appareil, et la requête contient votre reçu App Store pour que le serveur puisse vérifier votre abonnement. Sans Premium, Handla traduit sur votre appareil avec Apple Intelligence, lorsque votre appareil et votre langue le permettent, et rien n’est envoyé.</p>
+
+      <h2>Photos de recettes avec Premium</h2>
+      <p>Avec Premium, Handla peut embellir la photo d’une recette, ou en créer une pour une recette qui n’en a pas. Pour l’embellir, la photo est envoyée avec le nom et les ingrédients de la recette à notre propre serveur, media.plantry.app ; pour en créer une nouvelle, seuls le nom et les ingrédients sont envoyés. Le serveur fait créer l’image par un modèle d’image d’OpenAI et la renvoie, et Handla la stocke avec la recette sur votre appareil. La requête contient aussi votre reçu App Store, pour que le serveur puisse vérifier votre abonnement.</p>
 
       <h2>Partager des listes, des recettes et des plans de repas</h2>
       <p>Quand vous partagez une liste, Handla transmet son texte à l’app que vous choisissez, comme Messages ou Mail ; rien ne passe par nous. Quand vous partagez une recette ou un plan de repas sous forme de lien, Handla envoie cette recette ou ce plan, avec ses photos, à notre serveur recipe.handlagrocerylist.app, pour que le lien ait quelque chose à afficher. Toute personne qui a le lien peut l’ouvrir. Rien d’autre ne quitte votre appareil, et l’envoi ne contient ni votre nom ni votre compte Apple. Écrivez-nous si vous souhaitez qu’un lien partagé soit supprimé.</p>
 
       <h2>Appareil photo, micro et reconnaissance vocale</h2>
-      <p>Handla ne les demande que lorsque vous utilisez « Ajouter à la voix » pour la première fois ou activez la cuisine mains libres, et vous pouvez refuser tout en continuant à utiliser tout le reste.</p>
+      <p>Handla ne les demande que lorsque vous utilisez « Ajouter à la voix » pour la première fois, activez la cuisine mains libres ou scannez une page de livre de cuisine avec l’appareil photo, et vous pouvez refuser tout en continuant à utiliser tout le reste.</p>
       <p><b>Ajouter à la voix.</b> Transforme ce que vous dites en articles de votre liste, grâce au micro et à la reconnaissance vocale. Activez-le dans Réglages, et Handla se met à écouter dès que vous appuyez sur + ; un micro se trouve aussi à côté du champ d’ajout. La reconnaissance se fait sur votre appareil, avec le modèle vocal d’iOS. Tant que ce modèle n’a pas été téléchargé pour votre langue, l’ancienne reconnaissance vocale d’iOS prend le relais, et Apple peut alors traiter le son sur ses serveurs, conformément à la <a href="https://www.apple.com/fr/legal/privacy/">politique de confidentialité d’Apple</a>. Handla lui-même ne stocke ni n’envoie jamais le son.</p>
-      <p><b>Appareil photo.</b> Repère une main levée pour que vous puissiez tourner la page en cuisinant. La détection des gestes se fait entièrement sur votre appareil, et les images ne sont jamais stockées ni envoyées.</p>
+      <p><b>Appareil photo.</b> Repère une main levée pour que vous puissiez tourner la page en cuisinant. La détection des gestes se fait entièrement sur votre appareil, et les images ne sont jamais stockées ni envoyées. Il photographie aussi les pages de livres de cuisine quand vous en scannez une ; ce qu’il advient de ces photos est décrit plus haut, dans Scanner des pages de livres de cuisine.</p>
       <p><b>Commandes vocales en cuisine.</b> Écoute de courtes commandes comme « étape suivante » quand vous cuisinez mains libres. La reconnaissance se fait sur votre appareil. Le son n’est ni stocké ni envoyé.</p>
 
       <h2>Abonnements et paiements</h2>
@@ -99,7 +114,7 @@
       <p>Si vous nous écrivez, nous conservons votre message et votre adresse pour pouvoir vous répondre, et assurer le suivi si le même problème revient. Nous ne vous inscrivons à aucune liste de diffusion et ne transmettons votre adresse à personne.</p>
 
       <h2>Qui d’autre intervient</h2>
-      <p>La liste complète : Apple, pour l’App Store, les paiements, la reconnaissance vocale et la dictée ; TelemetryDeck, pour les statistiques anonymes décrites plus haut ; RevenueCat, pour la vérification des abonnements ; et les sites web et réseaux sociaux depuis lesquels vous choisissez d’enregistrer une recette. Aucune régie publicitaire, aucun courtier en données, aucun pixel de suivi. Nous ne vendons, ne louons ni n’échangeons de données personnelles, et nous ne l’avons jamais fait.</p>
+      <p>La liste complète : Apple, pour l’App Store, les paiements, la reconnaissance vocale et la dictée ; TelemetryDeck, pour les statistiques anonymes décrites plus haut ; RevenueCat, pour la vérification des abonnements ; Anthropic, dont le modèle Claude lit les pages de livres de cuisine et détermine les détails des recettes pour notre serveur de scan ; OpenAI, dont les modèles traduisent les recettes et créent des photos de recettes pour notre serveur multimédia ; et les sites web et réseaux sociaux depuis lesquels vous choisissez d’enregistrer une recette. Aucune régie publicitaire, aucun courtier en données, aucun pixel de suivi. Nous ne vendons, ne louons ni n’échangeons de données personnelles, et nous ne l’avons jamais fait.</p>
 
       <h2>Enfants</h2>
       <p>Handla ne s’adresse pas aux enfants de moins de 13 ans, et nous ne collectons pas sciemment d’informations les concernant.</p>

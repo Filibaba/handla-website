@@ -63,7 +63,7 @@
     <div class="about-inner">
       <h2>Lyhyesti</h2>
       <p>Listasi, reseptisi ja asetuksesi tallennetaan laitteellesi. Handlassa ei ole käyttäjätiliä, joten meillä ei ole mitään, mihin sinun pitäisi kirjautua.</p>
-      <p>Handla lähettää nimettömiä käyttötilastoja TelemetryDeckin kautta, ei näytä mainoksia eikä käytä mainostunnisteita. Tilastojen lisäksi laitteeltasi lähtee jotain vain silloin, kun itse pyydät: kun tallennat reseptin linkistä, jaat listan, reseptin tai ateriasuunnitelman tai tilaat Premiumin. Kukin näistä kuvataan alla.</p>
+      <p>Handla lähettää nimettömiä käyttötilastoja TelemetryDeckin kautta, ei näytä mainoksia eikä käytä mainostunnisteita. Tilastojen lisäksi laitteeltasi lähtee jotain vain silloin, kun itse pyydät: kun tallennat reseptin, skannaat keittokirjan sivun, jota Handla ei osaa lukea itse, käännät reseptin tai teetät reseptikuvan Premiumilla, jaat listan, reseptin tai ateriasuunnitelman tai tilaat Premiumin. Kukin näistä kuvataan alla.</p>
 
       <h2>Mitä Handla tallentaa ja minne</h2>
       <p>Kaikki, mitä luot Handlassa, on laitteellasi: listasi ja niiden tuotteet, tallentamasi tai itse kirjoittamasi reseptit, ateriasuunnitelmasi ja asetuksesi. Niitä ei ladata meille, emmekä näe niitä.</p>
@@ -81,15 +81,30 @@
 
       <h2>Reseptien tallentaminen linkeistä</h2>
       <p>Kun tallennat reseptin verkkosivulta, Handla hakee sivun itse ja lukee reseptin siitä laitteellasi. Sivusto näkee pyynnön samaan tapaan kuin miltä tahansa selaimelta.</p>
-      <p>Instagram-reelsin tai TikTok-videon tallentaminen kulkee oman palvelimemme media.plantry.app kautta. Palvelin hakee julkaisun ja palauttaa sen videon ja kuvatekstin. Lähetämme palvelimelle jakamasi linkin emmekä mitään tietoja sinusta. Valmis resepti tallennetaan laitteellesi.</p>
+      <p>Instagram-reelsin tai TikTok-videon tallentaminen kulkee oman palvelimemme media.plantry.app kautta. Palvelin hakee julkaisun ja palauttaa sen videon ja kuvatekstin. Lähetämme palvelimelle jakamasi linkin emmekä mitään tietoja sinusta. Valmis resepti tallennetaan laitteellesi. Jos reelsissä tai TikTokissa ei ole kirjoitettua reseptiä, Handla poimii vaiheet siitä, mitä videolla sanotaan ja näytetään, ja tekee sen laitteellasi.</p>
+      <p>Kun tuot reseptejä Melan tai Paprikan vientitiedostosta, tiedosto luetaan kokonaan laitteellasi. Mitään ei ladata palvelimelle.</p>
+
+      <h2>Keittokirjan sivujen skannaus</h2>
+      <p>Kun kuvaat keittokirjan sivun, painetun tai käsin kirjoitetun, Handla lukee sen ensin laitteellasi. Vain jos tulos näyttää väärin luetulta, kuten käsialan kanssa usein käy, Handla pienentää kuvan ja lähettää sen omalle palvelimellemme osoitteeseen scan.plantry.app. Palvelin välittää sen Claudelle, Anthropicin tekemälle tekoälymallille, joka lukee sivun ja palauttaa reseptin. Resepti tallennetaan laitteellesi.</p>
+      <p><b>Emme säilytä kuvaa.</b> Sitä ei tallenneta palvelimellemme, eikä sitä käytetä minkään mallin kouluttamiseen.</p>
+      <p>Pyynnön mukana kulkee myös App Store -kuittisi ja, jos sinulla ei ole Premiumia, Applen allekirjoittama tieto siitä, että olet ladannut Handlan (niin sanottu AppTransaction). Palvelin tarkistaa niiden avulla, onko sinulla tilaus, ja laskee, montako ilmaista sivua olet käyttänyt. Kumpikaan ei sisällä nimeäsi eikä sähköpostiosoitettasi.</p>
+
+      <h2>Reseptin tiedot</h2>
+      <p>Kun tallennat reseptin, Handla voi lähettää sen kuvan, ainekset ja vaiheet osoitteeseen scan.plantry.app, jossa Claude päättelee, millainen ruokalaji on kyseessä, mitä siinä on (esimerkiksi onko se vegaaninen tai gluteeniton), kauanko sen valmistus kestää ja tarjoillaanko se lämpimänä, jolloin kuvan päälle nousee höyryä. Vastaukset tallennetaan reseptin mukana laitteellesi, eikä kuvaa säilytetä palvelimellamme. Pyynnön mukana kulkee sama kuitti tai AppTransaction kuin skannauksessa, ja tämä on kaikille ilmaista.</p>
+
+      <h2>Reseptien kääntäminen</h2>
+      <p>Kun verkosta, Instagramista tai TikTokista tallentamasi resepti on kirjoitettu toisella kielellä, Handla kääntää sen sinun kielellesi. Premiumilla reseptin sanat (nimi, johdanto, ainekset ja vaiheet) lähetetään omalle palvelimellemme osoitteeseen media.plantry.app, joka kääntää ne OpenAI:n tekoälymallilla ja palauttaa käännöksen. Määrät ja yksiköt pysyvät laitteellasi, ja pyynnön mukana kulkee App Store -kuittisi, jotta palvelin voi tarkistaa tilauksesi. Ilman Premiumia Handla kääntää laitteellasi Apple Intelligencen avulla, jos laitteesi ja kielesi tukevat sitä, eikä mitään lähetetä.</p>
+
+      <h2>Reseptikuvat Premiumilla</h2>
+      <p>Premiumilla Handla voi siistiä reseptin kuvan tai tehdä kuvan reseptille, jolla sitä ei ole. Siistittävä kuva lähetetään reseptin nimen ja ainesten kanssa omalle palvelimellemme osoitteeseen media.plantry.app; uutta kuvaa varten lähetetään vain nimi ja ainekset. Palvelin teettää kuvan OpenAI:n kuvamallilla ja palauttaa sen, ja Handla tallentaa sen reseptin mukana laitteellesi. Pyynnön mukana kulkee myös App Store -kuittisi, jotta palvelin voi tarkistaa tilauksesi.</p>
 
       <h2>Listojen, reseptien ja ateriasuunnitelmien jakaminen</h2>
       <p>Kun jaat listan, Handla antaa sen tekstin valitsemallesi sovellukselle, kuten Viesteille tai Mailille; mikään ei kulje meidän kauttamme. Kun jaat reseptin tai ateriasuunnitelman linkkinä, Handla lataa reseptin tai suunnitelman kuvineen palvelimellemme osoitteeseen recipe.handlagrocerylist.app, jotta linkillä on jotain näytettävää. Kuka tahansa, jolla on linkki, voi avata sen. Laitteeltasi ei lähetetä mitään muuta, eikä ladattu sisältö sisällä nimeäsi tai Apple-tiliäsi. Kirjoita meille, jos haluat, että jaettu linkki poistetaan.</p>
 
       <h2>Kamera, mikrofoni ja puhe</h2>
-      <p>Handla pyytää näitä vain, kun käytät &rdquo;Lisää puhumalla&rdquo; -toimintoa ensimmäisen kerran tai otat handsfree-kokkauksen käyttöön, ja voit kieltäytyä ja silti käyttää kaikkea muuta.</p>
+      <p>Handla pyytää näitä vain, kun käytät &rdquo;Lisää puhumalla&rdquo; -toimintoa ensimmäisen kerran, otat handsfree-kokkauksen käyttöön tai skannaat kameralla keittokirjan sivun, ja voit kieltäytyä ja silti käyttää kaikkea muuta.</p>
       <p><b>Lisää puhumalla.</b> Muuttaa sanomasi listan tuotteiksi mikrofonin ja puheentunnistuksen avulla. Kun otat sen käyttöön Asetuksissa, plus-napautus alkaa kuunnella heti; syöttökentän vieressä on myös mikrofoni. Tunnistus tapahtuu laitteellasi iOS:n omalla puhemallilla. Niin kauan kuin kielesi mallia ei ole vielä ladattu, sen tilalla toimii iOS:n vanhempi puheentunnistus, ja Apple voi silloin käsitellä äänen palvelimillaan <a href="https://www.apple.com/fi/legal/privacy/">Applen tietosuojakäytännön</a> mukaisesti. Handla itse ei koskaan tallenna ääntä eikä lähetä sitä minnekään.</p>
-      <p><b>Kamera.</b> Tarkkailee kohotettua kättä, jotta voit vaihtaa sivua kokatessasi. Eleiden tunnistus tapahtuu kokonaan laitteellasi, eikä kuvaa koskaan tallenneta tai lähetetä minnekään.</p>
+      <p><b>Kamera.</b> Tarkkailee kohotettua kättä, jotta voit vaihtaa sivua kokatessasi. Eleiden tunnistus tapahtuu kokonaan laitteellasi, eikä kuvaa koskaan tallenneta tai lähetetä minnekään. Sillä kuvataan myös keittokirjan sivut, kun skannaat sellaisen; mitä näille kuville tapahtuu, kerrotaan yllä kohdassa Keittokirjan sivujen skannaus.</p>
       <p><b>Äänikomennot kokatessa.</b> Kuuntelee handsfree-kokkauksen aikana lyhyitä komentoja, kuten &rdquo;seuraava vaihe&rdquo;. Tunnistus tapahtuu laitteellasi. Ääntä ei tallenneta eikä lähetetä minnekään.</p>
 
       <h2>Tilaukset ja maksut</h2>
@@ -99,7 +114,7 @@
       <p>Jos kirjoitat meille, säilytämme viestisi ja osoitteesi, jotta voimme vastata ja palata asiaan, jos sama ongelma toistuu. Emme lisää sinua postituslistalle emmekä anna osoitettasi eteenpäin.</p>
 
       <h2>Keitä muita on mukana</h2>
-      <p>Koko lista: Apple App Storen, maksujen, puheentunnistuksen ja sanelun osalta, TelemetryDeck edellä kuvattuja nimettömiä tilastoja varten, RevenueCat tilausten tarkistamiseen sekä ne verkkosivustot ja sosiaalisen median palvelut, joista itse päätät tallentaa reseptin. Ei mainosverkostoja, ei tietojen välittäjiä eikä seurantapikseleitä. Emme myy, vuokraa tai vaihda henkilötietoja, emmekä ole koskaan tehneet niin.</p>
+      <p>Koko lista: Apple App Storen, maksujen, puheentunnistuksen ja sanelun osalta, TelemetryDeck edellä kuvattuja nimettömiä tilastoja varten, RevenueCat tilausten tarkistamiseen, Anthropic, jonka Claude-malli lukee keittokirjan sivuja ja päättelee reseptien tietoja skannauspalvelimellemme, OpenAI, jonka mallit kääntävät reseptejä ja tekevät reseptikuvia mediapalvelimellemme sekä ne verkkosivustot ja sosiaalisen median palvelut, joista itse päätät tallentaa reseptin. Ei mainosverkostoja, ei tietojen välittäjiä eikä seurantapikseleitä. Emme myy, vuokraa tai vaihda henkilötietoja, emmekä ole koskaan tehneet niin.</p>
 
       <h2>Lapset</h2>
       <p>Handlaa ei ole suunnattu alle 13-vuotiaille lapsille, emmekä tietoisesti kerää heiltä tietoja.</p>

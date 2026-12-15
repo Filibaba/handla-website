@@ -63,7 +63,7 @@
     <div class="about-inner">
       <h2>Kort fortalt</h2>
       <p>Dine lister, opskrifter og indstillinger gemmes på din enhed. Der er ingen Handla-konto, så der er intet, vi skal logge dig ind på.</p>
-      <p>Handla sender anonym brugsstatistik via TelemetryDeck, viser ingen reklamer og bruger ingen annonce-id’er. Ud over statistikken forlader noget kun din enhed, når du selv beder om det: når du gemmer en opskrift fra et link, deler en liste, en opskrift eller en madplan, eller abonnerer på Premium. Hvert tilfælde er beskrevet nedenfor.</p>
+      <p>Handla sender anonym brugsstatistik via TelemetryDeck, viser ingen reklamer og bruger ingen annonce-id’er. Ud over statistikken forlader noget kun din enhed, når du selv beder om det: når du gemmer en opskrift, scanner en kogebogsside, som Handla ikke selv kan læse, oversætter en opskrift eller laver et opskriftsbillede med Premium, deler en liste, en opskrift eller en madplan, eller abonnerer på Premium. Hvert tilfælde er beskrevet nedenfor.</p>
 
       <h2>Hvad Handla gemmer, og hvor</h2>
       <p>Alt, hvad du opretter i Handla, ligger på din enhed: dine lister og deres varer, de opskrifter, du gemmer eller skriver, dine madplaner og dine indstillinger. Det bliver ikke uploadet til os, og vi kan ikke se det.</p>
@@ -81,15 +81,30 @@
 
       <h2>Når du gemmer opskrifter fra links</h2>
       <p>Når du gemmer en opskrift fra en hjemmeside, henter Handla selv siden og læser opskriften ud af den på din enhed. Siden ser en forespørgsel, som den ville fra en hvilken som helst browser.</p>
-      <p>Når du gemmer en Instagram-reel eller en TikTok-video, går det gennem vores egen server på media.plantry.app, som henter opslaget og sender video og tekst tilbage. Vi sender serveren det link, du har delt, og intet om dig. Den færdige opskrift gemmes på din enhed.</p>
+      <p>Når du gemmer en Instagram-reel eller en TikTok-video, går det gennem vores egen server på media.plantry.app, som henter opslaget og sender video og tekst tilbage. Vi sender serveren det link, du har delt, og intet om dig. Den færdige opskrift gemmes på din enhed. Når en reel eller TikTok-video ikke har nogen skreven opskrift, samler Handla trinnene op fra det, der bliver sagt og vist i videoen, og det sker på din enhed.</p>
+      <p>Når du importerer opskrifter fra en eksportfil fra Mela eller Paprika, læses filen udelukkende på din enhed. Intet bliver uploadet.</p>
+
+      <h2>Scanning af kogebogssider</h2>
+      <p>Når du fotograferer en side fra en kogebog, trykt eller håndskrevet, læser Handla den først på din enhed. Kun når resultatet ser fejllæst ud, som det ofte gør med håndskrift, formindsker Handla billedet og sender det til vores egen server på scan.plantry.app. Den server sender det videre til Claude, en AI-model fra Anthropic, som læser siden og sender opskriften tilbage. Opskriften gemmes på din enhed.</p>
+      <p><b>Vi gemmer ikke billedet.</b> Det bliver ikke lagret på vores server, og det bruges ikke til at træne nogen model.</p>
+      <p>Forespørgslen indeholder også din App Store-kvittering og, hvis du ikke har Premium, Apples signerede bevis på, at du har hentet Handla (en såkaldt AppTransaction). Serveren bruger dem til at tjekke, om du abonnerer, og til at tælle, hvor mange gratis sider du har brugt. Ingen af dem indeholder dit navn eller din e-mailadresse.</p>
+
+      <h2>Opskriftsdetaljer</h2>
+      <p>Når du gemmer en opskrift, kan Handla sende dens billede, ingredienser og trin til scan.plantry.app, hvor Claude finder ud af, hvilken slags ret det er, hvad den indeholder (for eksempel om den er vegansk eller glutenfri), hvor lang tid den tager at lave, og om den serveres varm, hvilket giver billedet en sky af damp. Svarene gemmes sammen med opskriften på din enhed, og billedet bliver ikke gemt på vores server. Forespørgslen indeholder den samme kvittering eller AppTransaction som en scanning, og det er gratis for alle.</p>
+
+      <h2>Oversættelse af opskrifter</h2>
+      <p>Når en opskrift, du gemmer fra nettet, Instagram eller TikTok, er skrevet på et andet sprog, oversætter Handla den til dit. Med Premium sendes opskriftens ord (navnet, introduktionen, ingredienserne og trinnene) til vores egen server på media.plantry.app, som får dem oversat af en AI-model fra OpenAI og sender oversættelsen tilbage. Mængder og enheder bliver på din enhed, og forespørgslen indeholder din App Store-kvittering, så serveren kan tjekke dit abonnement. Uden Premium oversætter Handla på din enhed med Apple Intelligence, hvor din enhed og dit sprog understøttes, og intet bliver sendt.</p>
+
+      <h2>Opskriftsbilleder med Premium</h2>
+      <p>Med Premium kan Handla gøre en opskrifts billede pænere eller lave et til en opskrift, der ikke har noget. Når et billede gøres pænere, sendes det sammen med opskriftens navn og ingredienser til vores egen server på media.plantry.app; til et nyt billede sendes kun navnet og ingredienserne. Serveren får billedet lavet af en billedmodel fra OpenAI og sender det tilbage, og Handla gemmer det sammen med opskriften på din enhed. Forespørgslen indeholder også din App Store-kvittering, så serveren kan tjekke dit abonnement.</p>
 
       <h2>Når du deler lister, opskrifter og madplaner</h2>
       <p>Når du deler en liste, giver Handla teksten videre til den app, du vælger, for eksempel Beskeder eller Mail; intet går gennem os. Når du deler en opskrift eller en madplan som et link, uploader Handla opskriften eller planen med billeder til vores server på recipe.handlagrocerylist.app, så linket har noget at vise. Alle med linket kan åbne det. Intet andet fra din enhed bliver sendt, og uploaden indeholder hverken dit navn eller din Apple-konto. Skriv til os, hvis du vil have et delt link fjernet.</p>
 
       <h2>Kamera, mikrofon og tale</h2>
-      <p>Handla beder kun om adgang til dem, første gang du bruger »Tilføj med stemmen«, eller når du slår håndfri madlavning til, og du kan sige nej og stadig bruge alt andet.</p>
+      <p>Handla beder kun om adgang til dem, første gang du bruger »Tilføj med stemmen«, når du slår håndfri madlavning til, eller når du scanner en kogebogsside med kameraet, og du kan sige nej og stadig bruge alt andet.</p>
       <p><b>Tilføj med stemmen.</b> Gør det, du siger, til varer på din liste ved hjælp af mikrofonen og talegenkendelse. Slå det til i Indstillinger, så begynder et tryk på + at lytte med det samme; der er også en mikrofon ved siden af feltet. Genkendelsen foregår på din enhed med iOS’ egen talemodel. Indtil den model er hentet til dit sprog, træder iOS’ ældre talegenkendelse til, og Apple kan så behandle lyden på sine servere i henhold til <a href="https://www.apple.com/dk/legal/privacy/">Apples privatlivspolitik</a>. Handla selv gemmer eller uploader aldrig lyden.</p>
-      <p><b>Kamera.</b> Holder øje med en løftet hånd, så du kan bladre videre, mens du laver mad. Genkendelsen af håndbevægelser foregår udelukkende på din enhed, og billederne bliver aldrig gemt eller uploadet.</p>
+      <p><b>Kamera.</b> Holder øje med en løftet hånd, så du kan bladre videre, mens du laver mad. Genkendelsen af håndbevægelser foregår udelukkende på din enhed, og billederne bliver aldrig gemt eller uploadet. Det fotograferer også kogebogssider, når du scanner en; hvad der sker med de billeder, står under Scanning af kogebogssider ovenfor.</p>
       <p><b>Talekommandoer i køkkenet.</b> Lytter efter korte kommandoer som »næste trin«, når du laver mad håndfrit. Genkendelsen foregår på din enhed. Lyden bliver hverken gemt eller uploadet.</p>
 
       <h2>Abonnementer og betaling</h2>
@@ -99,7 +114,7 @@
       <p>Hvis du skriver til os, gemmer vi din besked og din adresse, så vi kan svare og følge op, hvis det samme problem dukker op igen. Vi sætter dig ikke på en mailingliste, og vi giver ikke din adresse videre.</p>
 
       <h2>Hvem der ellers er involveret</h2>
-      <p>Den komplette liste: Apple, for App Store, betalinger, talegenkendelse og diktering; TelemetryDeck, for den anonyme statistik ovenfor; RevenueCat, for at tjekke abonnementer; og de hjemmesider og sociale platforme, du selv vælger at gemme en opskrift fra. Der er ingen annoncenetværk, ingen datamæglere og ingen sporingspixels. Vi sælger, udlejer og bytter ikke personoplysninger og har aldrig gjort det.</p>
+      <p>Den komplette liste: Apple, for App Store, betalinger, talegenkendelse og diktering; TelemetryDeck, for den anonyme statistik ovenfor; RevenueCat, for at tjekke abonnementer; Anthropic, hvis model Claude læser kogebogssider og finder opskriftsdetaljer for vores scanningsserver; OpenAI, hvis modeller oversætter opskrifter og laver opskriftsbilleder for vores medieserver; og de hjemmesider og sociale platforme, du selv vælger at gemme en opskrift fra. Der er ingen annoncenetværk, ingen datamæglere og ingen sporingspixels. Vi sælger, udlejer og bytter ikke personoplysninger og har aldrig gjort det.</p>
 
       <h2>Børn</h2>
       <p>Handla er ikke rettet mod børn under 13 år, og vi indsamler ikke bevidst oplysninger fra dem.</p>

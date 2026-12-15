@@ -63,7 +63,7 @@
     <div class="about-inner">
       <h2>The short version</h2>
       <p>Your lists, recipes and settings are stored on your device. There&rsquo;s no Handla account, so there&rsquo;s nothing for us to log you in to.</p>
-      <p>Handla sends anonymous usage statistics through TelemetryDeck, shows no ads and uses no advertising identifiers. Apart from those statistics, something leaves your device only when you ask for it: saving a recipe from a link, sharing a list, a recipe or a meal plan, or subscribing to Premium. Each is described below.</p>
+      <p>Handla sends anonymous usage statistics through TelemetryDeck, shows no ads and uses no advertising identifiers. Apart from those statistics, something leaves your device only when you ask for it: saving a recipe, scanning a cookbook page Handla can&rsquo;t read on its own, translating a recipe or making a recipe photo with Premium, sharing a list, a recipe or a meal plan, or subscribing to Premium. Each is described below.</p>
 
       <h2>What Handla stores, and where</h2>
       <p>Everything you create in Handla lives on your device: your lists and their items, the recipes you save or write, your meal plans and your settings. It isn&rsquo;t uploaded to us, and we can&rsquo;t see it.</p>
@@ -81,15 +81,30 @@
 
       <h2>Saving recipes from links</h2>
       <p>When you save a recipe from a website, Handla fetches that page itself and reads the recipe out of it on your device. The site sees a request, as it would from any browser.</p>
-      <p>Saving an Instagram Reel or a TikTok goes through our own server at media.plantry.app, which fetches the post and passes back its video and caption. We send that server the link you shared and nothing about you. The finished recipe is stored on your device.</p>
+      <p>Saving an Instagram Reel or a TikTok goes through our own server at media.plantry.app, which fetches the post and passes back its video and caption. We send that server the link you shared and nothing about you. The finished recipe is stored on your device. When a Reel or TikTok has no written recipe, Handla picks up the steps from what&rsquo;s said and shown in the video, and it does that on your device.</p>
+      <p>Importing recipes from a Mela or Paprika export file happens entirely on your device. Nothing is uploaded.</p>
+
+      <h2>Scanning cookbook pages</h2>
+      <p>When you photograph a cookbook page, printed or handwritten, Handla reads it on your device first. Only when that reading looks misread, as it often does with handwriting, does Handla shrink the photo and send it to our own server at scan.plantry.app. That server passes it to Claude, an AI model made by Anthropic, which reads the page and returns the recipe. The recipe is stored on your device.</p>
+      <p><b>We don&rsquo;t keep the photo.</b> It isn&rsquo;t stored on our server, and it isn&rsquo;t used to train any model.</p>
+      <p>The request also carries your App Store receipt and, if you don&rsquo;t have Premium, Apple&rsquo;s signed record of your Handla download (called an AppTransaction). The server uses them to check for a subscription and to count the free pages you&rsquo;ve used. Neither contains your name or email address.</p>
+
+      <h2>Recipe details</h2>
+      <p>When you save a recipe, Handla may send its photo, ingredients and steps to scan.plantry.app, where Claude works out what kind of dish it is, what&rsquo;s in it (whether it&rsquo;s vegan or gluten-free, for instance), how long it takes to cook and whether it&rsquo;s served hot, which gives its photo a wisp of steam. The answers are stored with the recipe on your device, and the photo isn&rsquo;t kept on our server. The request carries the same receipt or AppTransaction as a scan, and it&rsquo;s free for everyone.</p>
+
+      <h2>Translating recipes</h2>
+      <p>When a recipe you save from the web, Instagram or TikTok is written in another language, Handla translates it into yours. With Premium, the recipe&rsquo;s words (its name, introduction, ingredients and steps) go to our own server at media.plantry.app, which has them translated by an AI model from OpenAI and sends the translation back. Amounts and units stay on your device, and the request carries your App Store receipt so the server can check your subscription. Without Premium, Handla translates on your device with Apple Intelligence, where your device and language support it, and nothing is sent.</p>
+
+      <h2>Recipe photos with Premium</h2>
+      <p>With Premium, Handla can clean up a recipe&rsquo;s photo, or make one for a recipe that has none. Cleaning up sends the photo, with the recipe&rsquo;s name and ingredients, to our own server at media.plantry.app; making a new photo sends only the name and ingredients. The server has the picture made by an image model from OpenAI and sends it back, and Handla stores it with the recipe on your device. The request also carries your App Store receipt, so the server can check your subscription.</p>
 
       <h2>Sharing lists, recipes and meal plans</h2>
       <p>When you share a list, Handla hands its text to the app you pick, such as Messages or Mail; nothing goes through us. When you share a recipe or a meal plan as a link, Handla uploads that recipe or plan, with its photos, to our server at recipe.handlagrocerylist.app so the link has something to show. Anyone with the link can open it. Nothing else from your device is sent, and the upload doesn&rsquo;t carry your name or Apple Account. Write to us if you want a shared link taken down.</p>
 
       <h2>Camera, microphone and speech</h2>
-      <p>Handla asks for these only when you first use Add by Voice or turn on hands-free cooking. You can refuse and still use everything else.</p>
+      <p>Handla asks for these only when you first use Add by Voice, turn on hands-free cooking or scan a cookbook page with the camera. You can refuse and still use everything else.</p>
       <p><b>Add by Voice.</b> Turns what you say into items on your list, using the microphone and speech recognition. Turn it on in Settings and tapping + starts listening; there&rsquo;s also a microphone beside the add field. Recognition runs on your device, with iOS&rsquo;s own speech model. Until that model has been downloaded for your language, iOS&rsquo;s older speech recognizer stands in, and Apple may then process the audio on its servers, under <a href="https://www.apple.com/legal/privacy/">Apple&rsquo;s privacy policy</a>. Handla itself never stores or uploads the audio.</p>
-      <p><b>Camera.</b> Watches for a raised hand so you can turn the page while cooking. Gesture detection runs entirely on your device, and the frames are never stored or uploaded.</p>
+      <p><b>Camera.</b> Watches for a raised hand so you can turn the page while cooking. Gesture detection runs entirely on your device, and the frames are never stored or uploaded. It also photographs cookbook pages when you scan one; what happens to those photos is described under Scanning cookbook pages above.</p>
       <p><b>Voice commands while cooking.</b> Listens for short commands such as &ldquo;next step&rdquo; while you cook hands-free. Recognition runs on your device. The audio isn&rsquo;t stored and isn&rsquo;t uploaded.</p>
 
       <h2>Subscriptions and payments</h2>
@@ -99,7 +114,7 @@
       <p>If you write to us, we keep your message and your address so we can reply and follow up if the same problem comes back. We don&rsquo;t add you to a mailing list and we don&rsquo;t pass your address on.</p>
 
       <h2>Who else is involved</h2>
-      <p>The complete list: Apple, for the App Store, payments, speech recognition and dictation; TelemetryDeck, for the anonymous statistics above; RevenueCat, for checking subscriptions; and the websites and social platforms you choose to save a recipe from. There are no advertising networks, no data brokers and no tracking pixels. We don&rsquo;t sell, rent or trade personal information, and we never have.</p>
+      <p>The complete list: Apple, for the App Store, payments, speech recognition and dictation; TelemetryDeck, for the anonymous statistics above; RevenueCat, for checking subscriptions; Anthropic, whose Claude model reads cookbook pages and works out recipe details for our scan server; OpenAI, whose models translate recipes and make recipe photos for our media server; and the websites and social platforms you choose to save a recipe from. There are no advertising networks, no data brokers and no tracking pixels. We don&rsquo;t sell, rent or trade personal information, and we never have.</p>
 
       <h2>Children</h2>
       <p>Handla isn&rsquo;t aimed at children under 13, and we don&rsquo;t knowingly collect information from them.</p>

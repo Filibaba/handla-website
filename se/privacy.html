@@ -63,7 +63,7 @@
     <div class="about-inner">
       <h2>Kort sagt</h2>
       <p>Dina listor, recept och inställningar sparas på din enhet. Det finns inget Handla-konto, så det finns inget för oss att logga in dig på.</p>
-      <p>Handla skickar anonym användningsstatistik via TelemetryDeck, visar ingen reklam och använder inga annonsidentifierare. Utöver statistiken lämnar något din enhet bara när du själv ber om det: när du sparar ett recept från en länk, delar en lista, ett recept eller en måltidsplan, eller prenumererar på Premium. Allt det beskrivs nedan.</p>
+      <p>Handla skickar anonym användningsstatistik via TelemetryDeck, visar ingen reklam och använder inga annonsidentifierare. Utöver statistiken lämnar något din enhet bara när du själv ber om det: när du sparar ett recept, skannar en kokbokssida som Handla inte kan läsa själv, översätter ett recept eller gör en receptbild med Premium, delar en lista, ett recept eller en måltidsplan, eller prenumererar på Premium. Allt det beskrivs nedan.</p>
 
       <h2>Vad Handla sparar, och var</h2>
       <p>Allt du skapar i Handla finns på din enhet: dina listor och varorna på dem, recepten du sparar eller skriver, dina måltidsplaner och dina inställningar. Inget av det laddas upp till oss, och vi kan inte se det.</p>
@@ -81,15 +81,30 @@
 
       <h2>Spara recept från länkar</h2>
       <p>När du sparar ett recept från en webbsida hämtar Handla sidan själv och läser ut receptet på din enhet. Webbplatsen ser en förfrågan, precis som från vilken webbläsare som helst.</p>
-      <p>När du sparar en Instagram-reel eller en TikTok går det via vår egen server på media.plantry.app, som hämtar inlägget och skickar tillbaka videon och bildtexten. Vi skickar länken du delade till servern, och ingenting om dig. Det färdiga receptet sparas på din enhet.</p>
+      <p>När du sparar en Instagram-reel eller en TikTok går det via vår egen server på media.plantry.app, som hämtar inlägget och skickar tillbaka videon och bildtexten. Vi skickar länken du delade till servern, och ingenting om dig. Det färdiga receptet sparas på din enhet. När en reel eller TikTok saknar skrivet recept plockar Handla upp stegen ur det som sägs och visas i videon, och det sker på din enhet.</p>
+      <p>När du importerar recept från en exportfil från Mela eller Paprika läses filen helt på din enhet. Inget laddas upp.</p>
+
+      <h2>Skanna kokbokssidor</h2>
+      <p>När du fotograferar en sida ur en kokbok, tryckt eller handskriven, läser Handla den först på din enhet. Bara när resultatet ser feltolkat ut, som det ofta gör med handskrift, krymper Handla bilden och skickar den till vår egen server på scan.plantry.app. Den servern skickar den vidare till Claude, en AI-modell från Anthropic, som läser sidan och svarar med receptet. Receptet sparas på din enhet.</p>
+      <p><b>Vi sparar inte bilden.</b> Den lagras inte på vår server, och den används inte för att träna någon modell.</p>
+      <p>Förfrågan innehåller också ditt App Store-kvitto och, om du inte har Premium, Apples signerade intyg om att du har hämtat Handla (en så kallad AppTransaction). Servern använder dem för att kontrollera om du prenumererar och för att räkna hur många gratissidor du har använt. Inget av dem innehåller ditt namn eller din e-postadress.</p>
+
+      <h2>Receptdetaljer</h2>
+      <p>När du sparar ett recept kan Handla skicka dess bild, ingredienser och steg till scan.plantry.app, där Claude räknar ut vilken sorts rätt det är, vad den innehåller (till exempel om den är vegansk eller glutenfri), hur lång tid den tar att laga och om den serveras varm, vilket ger bilden en slinga ånga. Svaren sparas med receptet på din enhet, och bilden sparas inte på vår server. Förfrågan innehåller samma kvitto eller AppTransaction som en skanning, och det är gratis för alla.</p>
+
+      <h2>Översätta recept</h2>
+      <p>När ett recept du sparar från webben, Instagram eller TikTok är skrivet på ett annat språk översätter Handla det till ditt. Med Premium skickas receptets ord (namnet, inledningen, ingredienserna och stegen) till vår egen server på media.plantry.app, som låter en AI-modell från OpenAI översätta dem och skickar tillbaka översättningen. Mängder och enheter stannar på din enhet, och förfrågan innehåller ditt App Store-kvitto så att servern kan kontrollera din prenumeration. Utan Premium översätter Handla på din enhet med Apple Intelligence, där din enhet och ditt språk stöds, och inget skickas.</p>
+
+      <h2>Receptbilder med Premium</h2>
+      <p>Med Premium kan Handla snygga till ett recepts bild, eller göra en till ett recept som saknar bild. När en bild snyggas till skickas den, med receptets namn och ingredienser, till vår egen server på media.plantry.app; för en ny bild skickas bara namnet och ingredienserna. Servern låter en bildmodell från OpenAI göra bilden och skickar tillbaka den, och Handla sparar den med receptet på din enhet. Förfrågan innehåller också ditt App Store-kvitto, så att servern kan kontrollera din prenumeration.</p>
 
       <h2>Dela listor, recept och måltidsplaner</h2>
       <p>När du delar en lista lämnar Handla över texten till appen du väljer, som Meddelanden eller Mail; inget går via oss. När du delar ett recept eller en måltidsplan som länk laddar Handla upp receptet eller planen, med bilder, till vår server på recipe.handlagrocerylist.app så att länken har något att visa. Alla som har länken kan öppna den. Inget annat från din enhet skickas, och uppladdningen innehåller inte ditt namn eller ditt Apple-konto. Skriv till oss om du vill att en delad länk tas bort.</p>
 
       <h2>Kamera, mikrofon och tal</h2>
-      <p>Handla ber bara om de här behörigheterna första gången du använder Lägg till med rösten, eller när du slår på Laga mat handsfree, och du kan säga nej och ändå använda allt annat.</p>
+      <p>Handla ber bara om de här behörigheterna första gången du använder Lägg till med rösten, när du slår på Laga mat handsfree eller när du skannar en kokbokssida med kameran, och du kan säga nej och ändå använda allt annat.</p>
       <p><b>Lägg till med rösten.</b> Gör om det du säger till varor på listan, med hjälp av mikrofonen och taligenkänning. Slå på det i Inställningar, så börjar ett tryck på + lyssna direkt; det finns också en mikrofon bredvid fältet. Igenkänningen sker på din enhet, med iOS egen talmodell. Tills den modellen har laddats ner för ditt språk tar den äldre taligenkänningen i iOS över, och Apple kan då behandla ljudet på sina servrar, enligt <a href="https://www.apple.com/se/legal/privacy/">Apples integritetspolicy</a>. Handla själv sparar aldrig ljudet och laddar aldrig upp det.</p>
-      <p><b>Kamera.</b> Håller utkik efter en lyft hand så att du kan bläddra vidare medan du lagar mat. Gestigenkänningen sker helt på din enhet, och bilderna sparas eller laddas aldrig upp.</p>
+      <p><b>Kamera.</b> Håller utkik efter en lyft hand så att du kan bläddra vidare medan du lagar mat. Gestigenkänningen sker helt på din enhet, och bilderna sparas eller laddas aldrig upp. Den fotograferar också kokbokssidor när du skannar en; vad som händer med de bilderna står under Skanna kokbokssidor ovan.</p>
       <p><b>Röstkommandon i köket.</b> Lyssnar efter korta kommandon som ”nästa steg” när du lagar mat handsfree. Igenkänningen sker på din enhet. Ljudet sparas inte och laddas inte upp.</p>
 
       <h2>Prenumerationer och betalningar</h2>
@@ -99,7 +114,7 @@
       <p>Om du skriver till oss sparar vi ditt meddelande och din adress så att vi kan svara och följa upp om samma problem dyker upp igen. Vi lägger inte till dig på någon e-postlista och vi lämnar inte ut din adress.</p>
 
       <h2>Vilka fler som är inblandade</h2>
-      <p>Hela listan: Apple, för App Store, betalningar, taligenkänning och diktering; TelemetryDeck, för den anonyma statistiken ovan; RevenueCat, för att kontrollera prenumerationer; och de webbplatser och sociala plattformar du själv väljer att spara recept från. Det finns inga annonsnätverk, inga datamäklare och inga spårningspixlar. Vi säljer, hyr ut eller byter inte personuppgifter, och det har vi aldrig gjort.</p>
+      <p>Hela listan: Apple, för App Store, betalningar, taligenkänning och diktering; TelemetryDeck, för den anonyma statistiken ovan; RevenueCat, för att kontrollera prenumerationer; Anthropic, vars modell Claude läser kokbokssidor och tar fram receptdetaljer åt vår skanningsserver; OpenAI, vars modeller översätter recept och gör receptbilder åt vår medieserver; och de webbplatser och sociala plattformar du själv väljer att spara recept från. Det finns inga annonsnätverk, inga datamäklare och inga spårningspixlar. Vi säljer, hyr ut eller byter inte personuppgifter, och det har vi aldrig gjort.</p>
 
       <h2>Barn</h2>
       <p>Handla riktar sig inte till barn under 13 år, och vi samlar inte medvetet in uppgifter från dem.</p>
